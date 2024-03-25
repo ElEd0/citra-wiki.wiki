@@ -50,7 +50,7 @@ As the supported way of transferring extra data, [Checkpoint](https://github.com
 7. Place the files in Citra's emulated SD card's extra data directory. You can open the extra data directory by right-clicking on a game in Citra and clicking "Open Extra Data Directory", and you should put the files inside the `user` folder. These directories may have to be created if the title the extra data was dumped from hasn’t been played in Citra yet\*\*.
 
 
-##### Example diagram showing the correct location of Mario vs. Donkey Kong: Tipping Stars extra data in Citra's [User Directory](/web/20240228215447/https://github.com/citra-emu/citra/wiki/User-Directory).
+##### Example diagram showing the correct location of Mario vs. Donkey Kong: Tipping Stars extra data in Citra's [User Directory](ed0/citra-wiki/wiki/User-Directory).
 
 
 

@@ -86,7 +86,7 @@ Yes, though you'll need to dump your 3DS' system keys for this to work:
 #### Can *Citra* run *Pokémon* games?
 
 
-All Pokémon games now work properly. For Pokémon X & Y, Linux users building from source need to take a look at [Building for Linux](/web/20240229192108/https://github.com/citra-emu/citra/wiki/Building-for-Linux) for building with the AAC audio decoder.
+All Pokémon games now work properly. For Pokémon X & Y, Linux users building from source need to take a look at [Building for Linux](ed0/citra-wiki/wiki/Building-for-Linux) for building with the AAC audio decoder.
 
 
 #### Does *Citra* run on an Apple silicon device?
@@ -263,7 +263,7 @@ A log file is a very useful tool for recording relevant information for use in t
 *Citra's* log file barely has any information.
 
 
-You may have an incorrect [*log filter*](https://github.com/citra-emu/citra/wiki/Log-Filters) configured. To reset it, go to *Emulation* in the menu bar, and then *Configure*. Then, in the *Debug* tab, in the *Logging* group, reset the *Global Log Filter* to `*:Info`.
+You may have an incorrect [*log filter*](ed0/citra-wiki/wiki/Log-Filters) configured. To reset it, go to *Emulation* in the menu bar, and then *Configure*. Then, in the *Debug* tab, in the *Logging* group, reset the *Global Log Filter* to `*:Info`.
 
 
 #### My game is crashing, but my *Citra* log file is empty.
@@ -540,8 +540,8 @@ Head to [https://www.microsoft.com/en-us/software-download/mediafeaturepack](htt
 Games need to be decrypted on a 3DS before being usable in *Citra* (unless you dump your system keys). This is a technical limitation, and it is unlikely that it can be removed in the foreseeable future. To decrypt your games, you will need to have a 3DS system with boot9strap installed and follow one of the following guides:
 
 
-* [Dumping Game Cartridges](/web/20240229192108/https://github.com/citra-emu/citra/wiki/Dumping-Game-Cartridges)
-* [Dumping Installed Titles](/web/20240229192108/https://github.com/citra-emu/citra/wiki/Dumping-Installed-Titles)
+* [Dumping Game Cartridges](ed0/citra-wiki/wiki/Dumping-Game-Cartridges)
+* [Dumping Installed Titles](ed0/citra-wiki/wiki/Dumping-Installed-Titles)
 
 
 #### What should I do if I get an error saying something like `GetConfigInfoBlock: Config block 0xXXXXX with flags X and size X was not found`?
@@ -584,7 +584,7 @@ So far only *MSI Afterburner* is being reported to have conflicts with *Citra*, 
 #### Where is the folder for the emulated SD card?
 
 
-The folder for the emulated SD card is named `sdmc` and can be found in *Citra's* [User Directory](/web/20240229192108/https://github.com/citra-emu/citra/wiki/User-Directory).
+The folder for the emulated SD card is named `sdmc` and can be found in *Citra's* [User Directory](ed0/citra-wiki/wiki/User-Directory).
 
 
 #### My issue isn't mentioned above/I tried the fix for my issue but it didn't work for me.
@@ -714,7 +714,7 @@ No. *Citra* only supports local wireless features between other *Citra* instance
 #### How can I develop or contribute to the project?
 
 
-If you're interested in contributing, fork the project here in [*GitHub*](https://github.com/citra-emu/citra), and then create a Pull Request when you're ready to submit your contribution. Unless your change is trivial, however, it is strongly recommended that you join our development channel (#citra-dev @ [Libera.Chat](https://libera.chat/)) to coordinate with the developers beforehand. Make sure to review our [coding guidelines](https://github.com/citra-emu/citra/wiki/Contributing) and ensure your changes follow them. If you're looking for ideas on things to work on, try looking around our issue tracker. Some issues are tagged with the [E-easy](https://github.com/citra-emu/citra/issues?q=is:open+is:issue+label:E-easy) label, which means they're smaller tasks that should be easier to get into.
+If you're interested in contributing, fork the project here in [*GitHub*](https://github.com/citra-emu/citra), and then create a Pull Request when you're ready to submit your contribution. Unless your change is trivial, however, it is strongly recommended that you join our development channel (#citra-dev @ [Libera.Chat](https://libera.chat/)) to coordinate with the developers beforehand. Make sure to review our [coding guidelines](ed0/citra-wiki/wiki/Contributing) and ensure your changes follow them. If you're looking for ideas on things to work on, try looking around our issue tracker. Some issues are tagged with the [E-easy](https://github.com/citra-emu/citra/issues?q=is:open+is:issue+label:E-easy) label, which means they're smaller tasks that should be easier to get into.
 
 
 #### I'd like to be a beta tester; how can I help?

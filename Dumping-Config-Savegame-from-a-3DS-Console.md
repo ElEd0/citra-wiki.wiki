@@ -26,7 +26,7 @@ This tutorial will cover how to dump the config savegame (alongside its system a
 Refer to threeSD [Quickstart Guide](https://github.com/zhaowenlan1779/threeSD/wiki/Quickstart-Guide) for importing your installed titles, updates, DLCs, save data, extra data, system files, etc. Note that you'll still need a hacked 3DS with GodMode9 to obtain your keys so that threeSD can decrypt the data on your SD card.
 
 
-##### Diagram showing the correct location of the config savegame in Citra's [User Directory](/web/20240228215450/https://github.com/citra-emu/citra/wiki/User-Directory).
+##### Diagram showing the correct location of the config savegame in Citra's [User Directory](ed0/citra-wiki/wiki/User-Directory).
 
 
 

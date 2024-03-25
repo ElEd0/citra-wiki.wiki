@@ -109,7 +109,7 @@ cd citra-canary
 ![19](images/68747470733a2f2f692e696d6775722e636f6d2f456c4e354264532e706e67)
 
 
-* NOTE: Please refer to [Common Issues](https://github.com/citra-emu/citra/wiki/Common-Issues) if any errors. If you did not find a solution feel free to ask us in the IRC channel: #citra @ [Freenode](https://webchat.freenode.net/).
+* NOTE: Please refer to [Common Issues](ed0/citra-wiki/wiki/Common-Issues) if any errors. If you did not find a solution feel free to ask us in the IRC channel: #citra @ [Freenode](https://webchat.freenode.net/).
 
 
 ## Clang Build with MSYS2

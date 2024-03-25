@@ -39,10 +39,10 @@ Refer to threeSD [Quickstart Guide](https://github.com/zhaowenlan1779/threeSD/wi
 
 1. Run 3dsutils via the homebrew launcher.
 2. Press A when prompted to begin. The system archives will be dumped. Wait for the process to finish, then press A when prompted to be taken back to the homebrew launcher.
-3. There will now be a `3dsutils` folder at the root of the 3DS's SD card. Inside that folder is a folder `nand`. Transfer the folder `nand` to the [User Directory](/web/20240228215451/https://github.com/citra-emu/citra/wiki/User-Directory). The folder will merge with the existing `nand` folder contained therein. If prompted to overwrite any files, say yes.
+3. There will now be a `3dsutils` folder at the root of the 3DS's SD card. Inside that folder is a folder `nand`. Transfer the folder `nand` to the [User Directory](ed0/citra-wiki/wiki/User-Directory). The folder will merge with the existing `nand` folder contained therein. If prompted to overwrite any files, say yes.
 
 
-##### Diagram showing the correct location of the system archives and shared font in Citra's [User Directory](/web/20240228215451/https://github.com/citra-emu/citra/wiki/User-Directory).
+##### Diagram showing the correct location of the system archives and shared font in Citra's [User Directory](ed0/citra-wiki/wiki/User-Directory).
 
 
 

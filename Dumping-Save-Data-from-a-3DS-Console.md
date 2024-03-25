@@ -50,7 +50,7 @@ As the supported way of transferring save data, [Checkpoint](https://github.com/
 7. Place the files in Citra's emulated SD card's save directory. You can open the save directory by right-clicking on a game in Citra and clicking "Open Save Data Directory". If the directory doesn't exist, start the game once and the directory will be created.
 
 
-##### Example diagram showing the correct location of New Super Mario Bros. 2 save data in Citra's [User Directory](/web/20240304193608/https://github.com/citra-emu/citra/wiki/User-Directory).
+##### Example diagram showing the correct location of New Super Mario Bros. 2 save data in Citra's [User Directory](ed0/citra-wiki/wiki/User-Directory).
 
 
 

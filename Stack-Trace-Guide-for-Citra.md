@@ -6,7 +6,7 @@ Original page: <https://web.archive.org/web/20240304193552/https://github.com/ci
 
 
 * Download and install [Visual Studio 2015 Community](https://www.visualstudio.com/vs/community/).
-* Download the [nightly build](https://github.com/citra-emu/citra-nightly/releases), [source code](https://github.com/citra-emu/citra-nightly/releases) and [debug symbols](https://ci.appveyor.com/project/citrabot/citra-nightly/build/artifacts) (**make sure they have the same commit hash**). If you've compiled your own [msvc build](https://github.com/citra-emu/citra/wiki/Building-for-Windows#msvc-build-for-windows), then skip this and the following step.
+* Download the [nightly build](https://github.com/citra-emu/citra-nightly/releases), [source code](https://github.com/citra-emu/citra-nightly/releases) and [debug symbols](https://ci.appveyor.com/project/citrabot/citra-nightly/build/artifacts) (**make sure they have the same commit hash**). If you've compiled your own [msvc build](ed0/citra-wiki/wiki/Building-for-Windows#msvc-build-for-windows), then skip this and the following step.
 ![1](images/687474703a2f2f692e696d6775722e636f6d2f384134375848702e706e67)
 ![2](images/687474703a2f2f692e696d6775722e636f6d2f343147394e51712e706e67)
 * Extract them and place the .pdb files from the debug symbols into the nightly build folder.

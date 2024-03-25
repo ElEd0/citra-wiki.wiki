@@ -8,7 +8,7 @@ Original page: <https://web.archive.org/web/20240304193617/https://github.com/ci
 We've just released an official Game Compatibility List, and you can check it out [here](https://citra-emu.org/game/).
 
 
-If a game is listed as being compatible with Citra but you are having trouble with it, please refer to the [FAQ](/web/20240304193617/https://github.com/citra-emu/citra/wiki/FAQ) before posting to the support forum.
+If a game is listed as being compatible with Citra but you are having trouble with it, please refer to the [FAQ](ed0/citra-wiki/wiki/FAQ) before posting to the support forum.
 
 
 

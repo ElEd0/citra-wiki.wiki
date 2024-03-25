@@ -11,7 +11,7 @@ Original page: <https://web.archive.org/web/20240304193553/https://github.com/ci
 #### Note on DLC and updates
 
 
-Dumping a cartridge does not dump DLC and updates for that cartridge. Those are stored on the SD card. See [Dumping Updates and DLCs](/web/20240304193553/https://github.com/citra-emu/citra/wiki/Dumping-Updates-and-DLCs) for more information.
+Dumping a cartridge does not dump DLC and updates for that cartridge. Those are stored on the SD card. See [Dumping Updates and DLCs](ed0/citra-wiki/wiki/Dumping-Updates-and-DLCs) for more information.
 
 
 

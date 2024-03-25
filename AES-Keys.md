@@ -17,7 +17,7 @@ In this method, you will create `aes_keys.txt` and `seeddb.bin` files from your 
 Note that the `seeddb.bin` reflects the seed encryption keys available on your console at the time of dumping. If you ever install and dump new games on your 3DS that use seed encryption, you may need to re-dump this file to acquire their seed keys for Citra.
 
 
-1. Download the GodMode9 script [here](https://github.com/citra-emu/citra/raw/master/dist/dumpkeys/DumpKeys.gm9) (Right Click -> Save Link As) and save it to the `gm9/scripts` directory on your SD card.
+1. Download the GodMode9 script [here](https://git.ed0.es/ed0/citra/raw/branch/master/dist/dumpkeys/DumpKeys.gm9) (Right Click -> Save Link As) and save it to the `gm9/scripts` directory on your SD card.
 2. Launch GodMode9 on your 3DS and run the script by pressing HOME, selecting "Scripts", and selecting "DumpKeys". Wait for the script to finish and return you to the GodMode9 menu, then turn off your 3DS.
 3. On your SD card you will find `gm9/aes_keys.txt` and `gm9/seeddb.bin`. Copy these files to the `sysdata` folder in your Citra user directory.
 
@@ -28,7 +28,7 @@ Note that the `seeddb.bin` reflects the seed encryption keys available on your c
 ### Manually
 
 
-As an alternative, instead of dumping a keys file using the script, you can create the file and provide all of the AES keys manually. The keys are supplied by filling the file `sysdata/aes_keys.txt` (located in the [User Directory](/web/20240229184704/https://github.com/citra-emu/citra/wiki/User-Directory)) in the following format:
+As an alternative, instead of dumping a keys file using the script, you can create the file and provide all of the AES keys manually. The keys are supplied by filling the file `sysdata/aes_keys.txt` (located in the [User Directory](ed0/citra-wiki/wiki/User-Directory)) in the following format:
 
 
 
