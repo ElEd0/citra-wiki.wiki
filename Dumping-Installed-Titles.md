@@ -8,7 +8,7 @@ Original page: <https://web.archive.org/web/20240228215448/https://github.com/ci
 #### Note on DLC and updates
 
 
-The latest version of Citra now supports DLCs and updates. Please see [Dumping Updates and DLCs](ed0/citra-wiki/wiki/Dumping-Updates-and-DLCs) on how to dump them.
+The latest version of Citra now supports DLCs and updates. Please see [Dumping Updates and DLCs](Dumping-Updates-and-DLCs) on how to dump them.
 
 
 

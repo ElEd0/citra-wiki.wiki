@@ -28,7 +28,7 @@ Note that the `seeddb.bin` reflects the seed encryption keys available on your c
 ### Manually
 
 
-As an alternative, instead of dumping a keys file using the script, you can create the file and provide all of the AES keys manually. The keys are supplied by filling the file `sysdata/aes_keys.txt` (located in the [User Directory](ed0/citra-wiki/wiki/User-Directory)) in the following format:
+As an alternative, instead of dumping a keys file using the script, you can create the file and provide all of the AES keys manually. The keys are supplied by filling the file `sysdata/aes_keys.txt` (located in the [User Directory](User-Directory)) in the following format:
 
 
 
